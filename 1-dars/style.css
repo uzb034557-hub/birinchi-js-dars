@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montenegrin Gothic One", serif;
+    transition: all 1.5s ease;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    background-attachment: fixed;    
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+h1 {
+    text-align: center;
+    font-size: 55px;
+    color: aquamarine;
+    margin-top: 20%;
+
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.box button{
+   width: 150px;
+   height: 55px;
+   padding: 10px;
+   border-radius: 15px;
+   margin-top: 30px;
+   
+}
+
+.box button:hover{
+    box-shadow: 0px 0px 17px aqua;
+    transform: translateY(-3px);
+
+}
+
+.katta{
+    display: flex;
+    justify-content: space-around;
+}
+
+.div{
+    font-size: 30px;
+    animation-name: myanimation;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+.div1{
+    font-size: 30px;
+    animation-name: myanimation1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes myanimation {
+   10% {
+        margin-left: 80%;
+        transition: all 1s ease;
+    }
+    
+    30%{
+        
+        margin-top: -30%;
+        transition: all 1s ease;
+    }
+    
+    50%{
+        margin-top: 10%;
+        transition: all 1s ease;
+    }
+
+    
+}
+
+@keyframes myanimation1 {
+   10% {
+        margin-right: 80%;
+        transition: all 1s ease;
+    }
+    
+    30%{
+        
+        margin-top: -30%;
+        transition: all 1s ease;
+    }
+    
+    50%{
+        margin-top: 10%;
+        transition: all 1s ease;
+    }
+
+    
+}

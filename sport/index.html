@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arzon Oqsil & Soat Murabbiyi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="main-wrapper">
+    <h1 id="greeting">Xayrli kun, Atlet!</h1>
+    
+    <!-- Soat va Sana -->
+    <div class="clock-card">
+      <div id="day-display">Dushanba</div>
+      <div id="clock-display">00:00:00</div>
+      <div id="date-display">01-Yanvar, 2026</div>
+
+      <!-- Kunlik progress bar -->
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+      <div id="progress-text">Kun progressi: 0%</div>
+    </div>
+
+    <!-- Maslahat va Retsept kartasi -->
+    <div class="nutrition-card">
+      <img id="food-img" src="" alt="Sport taomi">
+      <div class="food-info">
+        <div class="badges">
+          <span class="meal-badge" id="meal-time">Soatlik rejim</span>
+          <span class="protein-badge" id="protein-badge">0g Oqsil</span>
+        </div>
+        <h3 id="food-title">Taom nomi</h3>
+        <p id="food-desc">Tavsifi bu yerda chiqadi...</p>
+        <div class="recipe-box" id="food-recipe">👨‍🍳 Retsept bu yerda chiqadi...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
